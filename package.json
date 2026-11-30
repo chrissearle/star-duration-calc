@@ -23,7 +23,7 @@
     "@pinia/nuxt": "1.0.3",
     "@prometheus-io/client": "0.16.1",
     "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
     "nuxt": "4.7.0",
     "pinia": "4.1.0",
